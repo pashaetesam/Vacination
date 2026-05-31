@@ -40,6 +40,9 @@ INSTALLED_APPS = [
     'vaccine',
     'user',
     'vaccination',
+    'center',
+    'campain',
+    'slot',
 ]
 
 MIDDLEWARE = [
